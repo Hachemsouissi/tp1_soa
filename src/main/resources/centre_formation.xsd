@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"> <xs:element name="CentreFormation">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="Formations">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Formation" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Titre" type="xs:string"/>
+                                        <xs:element name="Domaine" type="xs:string"/>
+                                        <xs:element name="Duree" type="xs:string"/>
+                                        <xs:element name="Prix" type="xs:decimal"/>
+                                        <xs:element name="Formateur">
+                                            <xs:complexType>
+                                                <xs:attribute name="ref" type="xs:IDREF" use="required"/>
+                                            </xs:complexType>
+                                        </xs:element>
+                                        <xs:element name="Participants">
+                                            <xs:complexType>
+                                                <xs:sequence>
+                                                    <xs:element name="Participant" maxOccurs="unbounded">
+                                                        <xs:complexType>
+                                                            <xs:attribute name="ref" type="xs:IDREF" use="required"/>
+                                                        </xs:complexType>
+                                                    </xs:element>
+                                                </xs:sequence>
+                                            </xs:complexType>
+                                        </xs:element>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:ID" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="Formateurs">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Formateur" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Nom" type="xs:string"/>
+                                        <xs:element name="Specialite" type="xs:string"/>
+                                        <xs:element name="Experience" type="xs:string"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:ID" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="Participants">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Participant" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="Nom" type="xs:string"/>
+                                        <xs:element name="Email" type="xs:string"/>
+                                        <xs:element name="Niveau" type="xs:string"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:ID" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+                <xs:element name="Sessions">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="Session" maxOccurs="unbounded">
+                                <xs:complexType>
+                                    <xs:sequence>
+                                        <xs:element name="FormationId" type="xs:IDREF"/>
+                                        <xs:element name="DateDebut" type="xs:date"/>
+                                        <xs:element name="DateFin" type="xs:date"/>
+                                    </xs:sequence>
+                                    <xs:attribute name="id" type="xs:ID" use="required"/>
+                                </xs:complexType>
+                            </xs:element>
+                        </xs:sequence>
+                    </xs:complexType>
+                </xs:element>
+
+            </xs:sequence>
+            <xs:attribute name="nom" type="xs:string"/>
+            <xs:attribute name="adresse" type="xs:string"/>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

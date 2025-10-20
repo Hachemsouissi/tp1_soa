@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CentreFormation nom="TechLearn" adresse="Sfax" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                 xsi:noNamespaceSchemaLocation="centre_formation.xsd">
+
+    <Formations>
+        <Formation id="F1">
+            <Titre>Développement Web</Titre>
+            <Domaine>Informatique</Domaine>
+            <Duree>3 mois</Duree>
+            <Prix>500</Prix>
+            <Formateur ref="FR1"/>
+            <Participants>
+                <Participant ref="P1"/>
+                <Participant ref="P2"/>
+            </Participants>
+        </Formation>
+
+        <Formation id="F2">
+            <Titre>Marketing Digital</Titre>
+            <Domaine>Business</Domaine>
+            <Duree>2 mois</Duree>
+            <Prix>400</Prix>
+            <Formateur ref="FR2"/>
+            <Participants>
+                <Participant ref="P3"/>
+            </Participants>
+        </Formation>
+    </Formations>
+
+    <Formateurs>
+        <Formateur id="FR1">
+            <Nom>Amine Trabelsi</Nom>
+            <Specialite>Full Stack</Specialite>
+            <Experience>5 ans</Experience>
+        </Formateur>
+        <Formateur id="FR2">
+            <Nom>Salma Ben Ahmed</Nom>
+            <Specialite>SEO/SEA</Specialite>
+            <Experience>3 ans</Experience>
+        </Formateur>
+    </Formateurs>
+
+    <Participants>
+        <Participant id="P1">
+            <Nom>Ali</Nom>
+            <Email>ali@gmail.com</Email>
+            <Niveau>Débutant</Niveau>
+        </Participant>
+        <Participant id="P2">
+            <Nom>Sana</Nom>
+            <Email>sana@gmail.com</Email>
+            <Niveau>Intermédiaire</Niveau>
+        </Participant>
+        <Participant id="P3">
+            <Nom>Rania</Nom>
+            <Email>rania@gmail.com</Email>
+            <Niveau>Avancé</Niveau>
+        </Participant>
+    </Participants>
+
+    <Sessions>
+        <Session id="SE1">
+            <FormationId>F1</FormationId>
+            <DateDebut>2025-01-10</DateDebut>
+            <DateFin>2025-04-10</DateFin>
+        </Session>
+        <Session id="SE2">
+            <FormationId>F2</FormationId>
+            <DateDebut>2025-02-01</DateDebut>
+            <DateFin>2025-03-31</DateFin>
+        </Session>
+    </Sessions>
+
+</CentreFormation>
